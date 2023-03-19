@@ -1,6 +1,6 @@
 **Wiki**
 
-*Home
+*[Home](https://github.com/dm433/dogs/wiki)
 
 **Getting Started on Windows**
 
